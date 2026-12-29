@@ -1,0 +1,12 @@
+{
+  "model": "qwen2.5:1.5b",
+  "retrieval": "hybrid",
+  "chunk_words": 220,
+  "peak_ram_mb": 519,
+  "model_loaded_mb": {
+    "qwen2.5:1.5b": 1163,
+    "nomic-embed-text:latest": 324
+  },
+  "laptop": "Darwin arm64, 9 GB RAM",
+  "date": "2026-12-29 09:09"
+}

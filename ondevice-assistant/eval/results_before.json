@@ -1,0 +1,11 @@
+{
+  "model": "qwen2.5:1.5b",
+  "retrieval": "bm25",
+  "chunk_words": 220,
+  "peak_ram_mb": 471,
+  "model_loaded_mb": {
+    "qwen2.5:1.5b": 1163
+  },
+  "laptop": "Darwin arm64, 9 GB RAM",
+  "date": "2026-12-29 09:04"
+}

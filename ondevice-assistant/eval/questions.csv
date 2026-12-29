@@ -1,0 +1,26 @@
+﻿id,type,question,expected,gold_page,reference_answer
+1,easy,What is the total number of credits proposed for the four-year B.Tech in AI and Data Science?,163,15,163 credits.
+2,easy,How long is the mandatory induction program for new students?,three week|three-week|3 week|3-week|three weeks|3 weeks,20,Three weeks.
+3,easy,How many credits is one hour of tutorial per week worth?,1|one,15,1 credit.
+4,easy,What minimum percentage must a student score in both the internal assessment and the end semester exam to pass a theory course?,40,21,At least 40% in each.
+5,easy,What is the weightage of internal assessment for theory courses?,40,21,40% (end semester exam 60%).
+6,easy,Which grade is assigned for marks in the range 91 to 100?,aa|a+,21,AA / A+.
+7,easy,How many credits are allotted to Professional Elective courses in total?,18,15,18 credits.
+8,easy,What is the course code of Operating Systems?,pc304|pc 304,114 18 27,PC304.
+9,easy,How many credits does the Applied AI course carry?,4.5,105 18 26,4.5 credits.
+10,easy,In which semester is the Machine Learning core course taught?,iv|4|4th|fourth,18 26,Semester IV.
+11,hard,What is the total number of credits in Semester III?,27.5,25,27.5 credits.
+12,hard,How many more credits do Basic Science courses carry than Humanities and Social Science courses?,8|eight,15,8 (23 minus 15).
+13,hard,How is marking split between internal assessment and end semester exam for practical courses?,60;40,21,"60% internal, 40% end semester."
+14,hard,What grade does a student get for 55 marks in a course?,cc|c+,21,CC / C+.
+15,hard,What does the grade FR mean?,attendance,21,Fail due to shortage of attendance; the course must be repeated.
+16,hard,"How many mid semester tests are counted towards internal assessment, and out of how many?",two|2;three|3,21,The best two out of three.
+17,hard,"Which workshop is mandatory during the winter break after the fifth semester, and how long is it?",one week|one-week|1 week|1-week;entrepreneur|entrepreneurial|professional|industry,20,A one-week workshop on professional / industry / entrepreneurial orientation.
+18,hard,"For Professional Elective III in Semester VII, students must take at least one out of which subjects?",vision;natural language|nlp;speech,27,"Computer Vision and Image Processing, NLP, or Speech Processing."
+19,hard,What are the combined credits of Summer Internship I and Summer Internship II?,4.5,19 110 122,4.5 (1.5 + 3).
+20,hard,Which authors wrote the textbook prescribed for the Speech Processing elective?,jurafsky;martin,132 131,Dan Jurafsky and James H. Martin.
+21,unanswerable,What is the annual hostel fee?,,,The document does not say.
+22,unanswerable,What was the highest placement salary offered to graduates?,,,The document does not say.
+23,unanswerable,What is the name of the current Vice Chancellor of your university?,,,The document does not say.
+24,unanswerable,On what date does the 2027 end-semester examination begin?,,,The document does not say.
+25,unanswerable,How many GPUs does the college AI lab own?,,,The document does not say.
