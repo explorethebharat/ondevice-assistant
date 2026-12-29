@@ -27,7 +27,7 @@ Needs: Python 3.10+, 8 GB RAM recommended, about 1.5 GB of downloads.
 
 Better search (the "after" setting): `python app.py --retrieval hybrid`
 
-6. Demo and pitch video: https://youtu.be/gExeKzlnrFU
+6. Demo and pitch video: https://youtu.be/vw26aLDSVXw
 
 ## How it works
 
