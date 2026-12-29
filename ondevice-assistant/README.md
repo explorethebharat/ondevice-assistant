@@ -27,6 +27,8 @@ Needs: Python 3.10+, 8 GB RAM recommended, about 1.5 GB of downloads.
 
 Better search (the "after" setting): `python app.py --retrieval hybrid`
 
+6. Demo and pitch video: https://youtu.be/gExeKzlnrFU
+
 ## How it works
 
 PDF → text per page → chunks of 220 words that remember their page → the 4 best chunks are found
